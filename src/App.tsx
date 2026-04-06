@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Sparkles, BrainCircuit, Activity, Settings2 } from 'lucide-react';
+import { Sparkles /*, BrainCircuit, Activity, Settings2*/ } from 'lucide-react';
 import { SettingsModal } from './components/SettingsModal';
 import { EvaluationForm } from './components/EvaluationForm';
 import { ResultsView } from './components/ResultsView';
@@ -10,7 +10,7 @@ import { evaluateWithAI } from './lib/aiService';
 import './App.css';
 
 function App() {
-  const [useAI, setUseAI] = useState(false); // default off to prevent friction
+  const [useAI /*, setUseAI*/] = useState(false); // default off to prevent friction
   const [showSettings, setShowSettings] = useState(false);
   const [apiKey, setApiKey] = useState(localStorage.getItem('openai_api_key') || '');
   const [isLoading, setIsLoading] = useState(false);
