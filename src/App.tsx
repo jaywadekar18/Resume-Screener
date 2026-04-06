@@ -66,9 +66,10 @@ function App() {
           <div className="flex-center" style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'var(--accent-color)' }}>
             <Sparkles size={20} color="white" />
           </div>
-          <h1 style={{ fontSize: '1.5rem', margin: 0 }}>FitCheck<span style={{color: 'var(--text-secondary)', fontSize: '1.5rem'}}>.ai</span></h1>
+          <h1 style={{ fontSize: '1.5rem', margin: 0 }}>Resume Screener</h1>
         </div>
         
+        {/* AI Features commented out for later use
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
           <div className="flex-center" style={{ padding: '6px 8px', gap: '8px', background: 'rgba(0,0,0,0.2)', borderRadius: '100px', border: '1px solid var(--surface-border)' }}>
             <span style={{ fontSize: '0.85rem', color: useAI ? 'var(--text-primary)' : 'var(--text-secondary)', paddingLeft: '8px', fontWeight: 500 }}>AI Analysis</span>
@@ -91,6 +92,7 @@ function App() {
             <Settings2 size={18} />
           </button>
         </div>
+        */}
       </header>
 
       <main style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: '2rem' }}>
