@@ -41,30 +41,13 @@ function PDFViewerWithHighlights({ fileUrl, keywords }: { fileUrl: string; keywo
     
     const parts = text.split(regexPattern);
 
-    return (
-      <>{
-        parts.map((part: string, i: number) => {
-          const isMatch = sortedKeywords.some(k => k.toLowerCase() === part.toLowerCase());
-          if (isMatch) {
-            return (
-              <mark 
-                key={i} 
-                style={{ 
-                  backgroundColor: '#10b981', 
-                  color: '#fff',
-                  borderRadius: '4px',
-                  padding: '2px 4px',
-                  mixBlendMode: 'multiply'
-                }}
-              >
-                {part}
-              </mark>
-            );
-          }
-          return part;
-        })
-      }</>
-    );
+    return parts.map((part: string) => {
+      const isMatch = sortedKeywords.some(k => k.toLowerCase() === part.toLowerCase());
+      if (isMatch) {
+        return `<mark style="background-color: rgba(16, 185, 129, 0.4); color: transparent; border-radius: 2px;">${part}</mark>`;
+      }
+      return part;
+    }).join('');
   }, [keywords]);
 
   return (
